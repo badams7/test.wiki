@@ -25,6 +25,7 @@
 
      a. System idle for timeout period
        1. System ends session
+
   3. System resumes at previous screen
 
 4a. Customer enters incorrect PIN:
