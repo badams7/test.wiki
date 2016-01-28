@@ -23,10 +23,10 @@
   1. System indicates incorrect entry
   2. Resume at step 3
 
+2-8a. Customers does not interact with system for 20 seconds
+  1. System logs customer off
+  2. Resume at step 1
+
 8a. Customer requests invalid amount of funds
   1. System indicates insufficient funds
   2. Resume at step 6
-
-5-8a. Customers does not interact with system for 20 seconds
-  1. System logs customer off
-  2. Resume at step 1
