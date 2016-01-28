@@ -19,9 +19,12 @@
 8. System checks balance, debits account, and dispenses cash with optional receipt
 
 ## Extensions
-2-8a. Customers does not interact with system for 20 seconds
-  1. System logs customer off
-  2. Resume at step 1
+2-8a. System idle for predetermined timeout period
+  1. System requests if customer needs more time
+  2. Customer requests additional time
+     a. System idle for timeout period
+       1. System ends session
+  3. System resumes at previous screen
 
 4a. Customer enters incorrect PIN:
   1. System indicates incorrect entry
